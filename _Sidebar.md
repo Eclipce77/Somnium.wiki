@@ -31,5 +31,3 @@
 - [Curios API](Compat-Curios)
 - [GeckoLib](Compat-GeckoLib)
 - [Pehkui](Compat-Pehkui)
-
-**Reference**
