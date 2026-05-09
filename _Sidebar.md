@@ -2,6 +2,9 @@
 
 **Getting Started**
 - [Installation & Setup](Getting-Started)
+- [Events](Events)
+- [Configuration](Configuration)
+- [Commands](Commands)
 
 **Powers**
 - [Overview](Powers)
@@ -30,6 +33,3 @@
 - [Pehkui](Compat-Pehkui)
 
 **Reference**
-- [Commands](Commands)
-- [Events](Events)
-- [Configuration](Configuration)
