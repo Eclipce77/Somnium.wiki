@@ -2,21 +2,6 @@
  
 Somnium provides optional integration with [Curios API](https://modrinth.com/mod/curios). When Curios is present, you can create equippable items that interact with Somnium's power, tag, stamina, and meter systems.
  
-## Setup
- 
-### build.gradle
- 
-```groovy
-repositories {
-    maven { url = "https://maven.theillusivec4.top/" }
-}
- 
-dependencies {
-    compileOnly fg.deobf("top.theillusivec4.curios:curios-forge:5.14.1+1.20.1:api")
-    runtimeOnly fg.deobf("top.theillusivec4.curios:curios-forge:5.14.1+1.20.1")
-}
-```
- 
 ## Base Classes
  
 Somnium provides several base classes in `net.eclipce.somnium.compat.curios`:
