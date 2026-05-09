@@ -5,8 +5,8 @@
 
 **Powers**
 - [Overview](Powers)
-- [Creating Powers](Powers-Setup)
-- [Power Leveling](Powers-Leveling)
+- [Creating Powers](Power-Setup)
+- [Power Leveling](Power-Leveling)
 
 **Abilities**
 - [Overview](Abilities)
