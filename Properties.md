@@ -1,4 +1,4 @@
-# Abilities — Properties Reference
+# Properties
  
 All properties available on `AbilityType.Properties`:
  
