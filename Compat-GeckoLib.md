@@ -2,30 +2,6 @@
  
 Somnium provides optional integration with [GeckoLib 4](https://modrinth.com/mod/geckolib) for animated entities, armor, projectiles, and ability cast animations.
  
-## Setup
- 
-### build.gradle
- 
-```groovy
-repositories {
-    maven { url = "https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/" }
-}
- 
-dependencies {
-    implementation fg.deobf("software.bernie.geckolib:geckolib-forge-1.20.1:4.8.3")
-}
-```
- 
-GeckoLib uses mixins, so add SpongePowered to `settings.gradle`:
- 
-```groovy
-pluginManagement {
-    repositories {
-        maven { url = "https://repo.spongepowered.org/repository/maven-public/" }
-    }
-}
-```
- 
 ## Base Classes
  
 Somnium provides GeckoLib-ready base classes in `net.eclipce.somnium.compat.geckolib.base`:
