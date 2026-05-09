@@ -10,10 +10,10 @@
 
 **Abilities**
 - [Overview](Abilities)
-- [Standard Abilities](Abilities-Standard)
-- [Transformations](Abilities-Transformations)
-- [Passives](Abilities-Passives)
-- [Properties Reference](Abilities-Properties)
+- [Standard Abilities](Standard-Ability)
+- [Transformations](Ability-Transformations)
+- [Passives](Ability-Passives)
+- [Properties](Ability-Properties)
 
 **Stamina & Meters**
 - [Stamina System](Stamina)
