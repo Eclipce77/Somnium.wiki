@@ -2,22 +2,6 @@
  
 Somnium provides optional integration with [Pehkui](https://modrinth.com/mod/pehkui) for entity scaling during transformations and ability effects.
  
-## Setup
- 
-### build.gradle
- 
-```groovy
-repositories {
-    maven { url = "https://jitpack.io" }
-}
- 
-dependencies {
-    compileOnly fg.deobf("com.github.Virtuoel:Pehkui:3.8.2-1.20.1-forge")
-}
-```
- 
-> **Note:** Use `compileOnly` only. Pehkui's mixins can cause crashes in dev environments with Parchment mappings. It works correctly in production (SRG mappings). Test Pehkui integration by building the jar and running it in a standard Minecraft instance.
- 
 ## ScaleConfig
  
 `ScaleConfig` is a data class that defines a complete scaling operation:
