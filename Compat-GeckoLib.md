@@ -1,6 +1,10 @@
 # GeckoLib Compatibility
  
 Somnium provides optional integration with [GeckoLib 4](https://modrinth.com/mod/geckolib) for animated entities, armor, projectiles, and ability cast animations.
+
+## Implementation
+
+https://github.com/bernie-g/geckolib/wiki/Installation-(Geckolib4)
  
 ## Base Classes
  
