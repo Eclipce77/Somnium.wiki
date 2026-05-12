@@ -1,6 +1,10 @@
 # Curios API Compatibility
  
 Somnium provides optional integration with [Curios API](https://modrinth.com/mod/curios). When Curios is present, you can create equippable items that interact with Somnium's power, tag, stamina, and meter systems.
+
+## Implementation
+
+https://docs.illusivesoulworks.com/1.20.x/curios/getting-started
  
 ## Base Classes
  
