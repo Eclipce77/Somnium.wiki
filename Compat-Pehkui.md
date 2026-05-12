@@ -1,6 +1,11 @@
 # Pehkui Compatibility
  
 Somnium provides optional integration with [Pehkui](https://modrinth.com/mod/pehkui) for entity scaling during transformations and ability effects.
+
+## Implementation
+
+https://github.com/Virtuoel/Pehkui/tree/forge/1.20.1?tab=readme-ov-file#information-for-developers
+(Open the dropdown menu below title)
  
 ## ScaleConfig
  
