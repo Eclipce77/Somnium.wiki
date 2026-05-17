@@ -4,10 +4,10 @@ Powers and abilities are registered separately via `DeferredRegister`, then link
  
 ```java
 public static final DeferredRegister<AbilityType> ABILITIES =
-    DeferredRegister.create(SomniumRegistries.ABILITY_TYPE_KEY, "yourmod");
+    DeferredRegister.create(SomniumRegistries.ABILITY_TYPE_NAME, "yourmod");
  
 public static final DeferredRegister<Power> POWERS =
-    DeferredRegister.create(SomniumRegistries.POWER_KEY, "yourmod");
+    DeferredRegister.create(SomniumRegistries.POWER_NAME, "yourmod");
  
 // Register abilities first — standalone, no power reference yet
 public static final RegistryObject<AbilityType> FIREBALL =
