@@ -24,10 +24,10 @@ dependencies {
 ### gradle.properties
  
 ```properties
-somnium_version=1.0.0
+somnium_version=1.0.1
 ```
  
-> Replace `1.0.0` with the [latest release tag](https://github.com/Eclipce77/Somnium/releases). JitPack builds from GitHub tags, so the version must match an existing release or commit hash.
+> Replace `1.0.1` with the [latest release tag](https://github.com/Eclipce77/Somnium/releases). JitPack builds from GitHub tags, so the version must match an existing release or commit hash.
  
 ### Alternative: Local Jar
  
