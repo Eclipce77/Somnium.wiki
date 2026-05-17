@@ -35,7 +35,7 @@ If you prefer not to use JitPack, you can reference Somnium as a local jar:
  
 ```groovy
 dependencies {
-    implementation fg.deobf(files("libs/somnium-1.0.0.jar"))
+    implementation fg.deobf(files("libs/somnium-1.0.1.jar"))
 }
 ```
  
