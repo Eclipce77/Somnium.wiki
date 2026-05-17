@@ -86,10 +86,10 @@ src/main/java/com/yourmod/
 ```java
 public class ModPowers {
     public static final DeferredRegister<AbilityType> ABILITIES =
-        DeferredRegister.create(SomniumRegistries.ABILITY_TYPE_KEY, "yourmod");
+        DeferredRegister.create(SomniumRegistries.ABILITY_TYPE_NAME, "yourmod");
  
     public static final DeferredRegister<Power> POWERS =
-        DeferredRegister.create(SomniumRegistries.POWER_KEY, "yourmod");
+        DeferredRegister.create(SomniumRegistries.POWER_NAME, "yourmod");
  
     public static final RegistryObject<AbilityType> FIREBALL =
         ABILITIES.register("fireball", FireballAbility::new);
